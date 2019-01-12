@@ -8,4 +8,4 @@ This is a less a repository more a loose collection on notes.
 
 ## [Ansible](Ansible)
 
-## [Linux Bash Notes](Linux\ Bash\ Notes)
+## [Linux Bash Notes](Linux-Bash-Notes)
