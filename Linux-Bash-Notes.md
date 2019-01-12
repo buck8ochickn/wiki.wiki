@@ -1,14 +1,17 @@
 #code snipits 
- 
+
+###template 
 ~~~bash
 fill me
 ~~~
- 
-add the date in terminal to file names
+
+
+###add the date in terminal to file names
 ~~~bash
 $ touch "foo.backup.$(date +%F_%R)"
 ~~~
 
+###copy over your ssh key
 ~~~bash
 ssh-copy-id -i ~/.ssh/mykey user@host
 ~~~
