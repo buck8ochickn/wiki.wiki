@@ -1,6 +1,6 @@
 # Buck8oWiki
 
-This is a less a repository more a loose collection on notes.
+This is a less a repository more a loose collection of notes.
 
 ## Markdown help
 
