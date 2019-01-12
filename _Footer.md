@@ -1,1 +1,1 @@
-A simple wiki by Nic Garner
+A simple wiki by Nic Garner; edits welcome
