@@ -23,4 +23,4 @@ This logs into the server host, and copies keys to the server, and configures th
 ###ignore ssh key
 ~~~bash
 ssh -o PreferredAuthentications=password -o PubkeyAuthentication=no example.com
-~~~bash
+~~~
