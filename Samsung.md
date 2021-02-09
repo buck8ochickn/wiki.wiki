@@ -1,0 +1,1 @@
+Samsung is a software vendor first and a hardware vendor second. I have had issues with their hardware falling out of support. But I do like their phones.
